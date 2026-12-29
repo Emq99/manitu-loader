@@ -1,5 +1,5 @@
 -- MUST BE SET: public address of the bot's API, no trailing slash (a trailing slash is stripped anyway)
-local API_URL = "https://alto-les-sharp-parties.trycloudflare.com"
+local API_URL = "https://manitubot.duckdns.org"
 
 local HttpService = game:GetService("HttpService")
 local lp = game:GetService("Players").LocalPlayer
